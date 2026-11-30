@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T09:03:00",
+ "generated_at": "2026-11-30T09:17:24",
  "total": 979,
  "counts": {
   "installed": 174,
@@ -2510,9 +2510,9 @@
    "id": "installed/tencent-survey",
    "name": "腾讯问卷",
    "dir_name": "tencent-survey",
-   "description": "腾讯问卷（wj.qq.com）- 在线问卷调查平台。涉及「问卷」「调查」「表单」「投票」「考试」「测评」「wj.qq.com」等操作时优先使用。支持能力：(1) 获取问卷详情（标题、设置、页面、题目、选项完整结构 + 纯文本 DSL + 自定义逻辑）(2) 使用纯文本创建问卷（text 必填，支持指定场景/指定项目）(3) 更新问卷中的单个题目（DSL 格式）(4) 获取问卷回答列表（支持游标分页）(5) 更新问卷自定义逻辑（条件显示/隐藏、跳转、替换、随机排序等）。支持场景：调查(1)、考试(3)、测评(6)、投票(8)。",
+   "description": "腾讯问卷（wj.qq.com）- 在线问卷调查平台。涉及「问卷」「调查」「表单」「投票」「考试」「测评」「wj.qq.com」等操作时优先使用。支持能力：(1) 获取问卷详情（标题、设置、页面、题目、选项完整结构 + 纯文本 DSL + 自定义逻辑）(2) 使用纯文本创建问卷（text 必填，支持指定场景/指定项目）(3) 更新问卷中的单个题目（DSL 格式）(4) 向已有问卷批量追加/插入题目（DSL）(5) 按question_id 单题删除（破坏性）(6) 更新问卷设置（发布/关闭回收、登录要求、答题限制、时间窗）(7) 获取问卷回答列表（支持游标分页）(8) 更新问卷自定义逻辑（条件显示/隐藏、跳转、替换、随机排序等）。支持场景：调查(1)、考试(3)、测评(6)、投票(8)。",
    "when_to_use": "",
-   "version": "1.1.2",
+   "version": "1.4.0",
    "source": "installed",
    "source_name": "已安装技能",
    "status": "已安装",
@@ -2525,8 +2525,8 @@
    "kunpeng_score": 2,
    "path": "/Users/xiezhancheng/.workbuddy/skills/tencent-survey/SKILL.md",
    "icon": "/Users/xiezhancheng/.workbuddy/skills/tencent-survey/_icon.png",
-   "installed_at": 1784559519499,
-   "size_kb": 13.5
+   "installed_at": 1795878595204,
+   "size_kb": 28.1
   },
   {
    "id": "installed/football-bayes",
@@ -2652,21 +2652,23 @@
    "dir_name": "fbs-bookwriter",
    "description": "把散稿编成书。按读者和用途排章节、试写样章，已有书稿可只改指定一节，保留原稿并交付可编辑长文。触发词：福帮手、福帮手写书skill、福帮手写书、写书、出书、写长篇、写手册、写白皮书、写行业指南、协作写书、定大纲、写章节、封面、插图、排版构建、导出、去AI味、质量自检、图文书、写报道、写深度稿、写特稿、写专题、写调查报道、写长文、拆书改写、海外本地化改写、爆款结构改写、激活原料、原料盘点、整理素材",
    "when_to_use": "",
-   "version": "2026.11.1905",
+   "version": "2026.11.2401",
    "source": "installed",
    "source_name": "已安装技能",
    "status": "已安装",
    "plugin": null,
    "category": "文档创作",
-   "category_secondary": [],
+   "category_secondary": [
+    "开发工程"
+   ],
    "roles": [],
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
    "path": "/Users/xiezhancheng/.workbuddy/skills/fbs-bookwriter/SKILL.md",
    "icon": "/Users/xiezhancheng/.workbuddy/skills/fbs-bookwriter/_icon.png",
-   "installed_at": 1795178717304,
-   "size_kb": 53.8
+   "installed_at": 1795878594435,
+   "size_kb": 52.0
   },
   {
    "id": "official_cache/humanizer",
@@ -3454,16 +3456,15 @@
    "id": "installed/kdocs",
    "name": "金山文档|WPS云文档",
    "dir_name": "kdocs",
-   "description": "操作金山文档（WPS 云文档 / Kdocs / 365.kdocs.cn / www.kdocs.cn）云文档的官方 Skill。核心能力覆盖云端新建、读取、编辑、搜索、分享、整理在线文档（智能文档、Word、Excel、PDF、PPT、演示文稿、智能表格、多维表格）及个人知识库。当用户的任务涉及云文档操作时使用，包括但不限于：写周报/日报/工作汇报、处理合同/发票、创建报名表/登记表、网页剪藏、接龙转表格、信息收集、文档总结与内容生成、改写仿写、翻译、AI PPT生成、PDF拆分导出、标签分类归档、收藏管理、碎片笔记整理、表格美化、回收站还原、知识库管理。",
+   "description": "操作金山文档（WPS 云文档 / Kdocs）云文档的官方 Skill，支持处理 `https://kdocs.cn/l/...`、`https://www.kdocs.cn/l/...` 或 `https://365.kdocs.cn/l/...` 形式的文档 URL。核心能力覆盖云端新建、读取、编辑、搜索、分享、整理在线文档（智能文档、Word、Excel、PDF、PPT、演示文稿、智能表格、多维表格）。当用户的任务涉及云文档操作时使用，包括但不限于：写周报/日报/工作汇报、处理合同/发票、创建报名表/登记表、网页剪藏、接龙转表格、信息收集、文档总结与内容生成、改写仿写、翻译、AI PPT生成、PDF拆分导出、标签分类归档、收藏管理、碎片笔记整理、表格美化、回收站还原。",
    "when_to_use": "",
-   "version": "2.5.7",
+   "version": "2.9.6",
    "source": "installed",
    "source_name": "已安装技能",
    "status": "已安装",
    "plugin": null,
    "category": "文档创作",
    "category_secondary": [
-    "开发工程",
     "办公协同"
    ],
    "roles": [
@@ -3474,8 +3475,8 @@
    "kunpeng_score": 1,
    "path": "/Users/xiezhancheng/.workbuddy/skills/kdocs/SKILL.md",
    "icon": null,
-   "installed_at": 1784559474395,
-   "size_kb": 17.3
+   "installed_at": 1795878594952,
+   "size_kb": 19.2
   },
   {
    "id": "installed/fc-football-deck",
