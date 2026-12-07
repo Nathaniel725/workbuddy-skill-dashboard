@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T09:17:24",
- "total": 979,
+ "generated_at": "2026-12-07T09:01:52",
+ "total": 985,
  "counts": {
   "installed": 174,
-  "builtin": 150,
+  "builtin": 157,
   "official_market": 438,
   "expert": 8,
   "connector": 147
@@ -838,9 +838,9 @@
    "id": "installed/workrally",
    "name": "WorkRally",
    "dir_name": "workrally",
-   "description": "WorkRally CLI (workrally) — 面向 AI Agent 的 AIGC 漫剧视频创作全流程工具集。支持 AI 生图、AI 生视频、视频提示词优化、画布生音频/音乐、混元 3D 模型生成、AI 生音频、项目/剧集/场次/分镜的完整 CRUD、资产库、媒资管理、无限画布、文件上传下载等。Use when user asks to generate images, generate videos, generate audio, generate music, generate 3d, optimize video prompts, manage projects, series, shots, upload files, download assets, manage materials, or interact with WorkRally platform via command line.",
+   "description": "WorkRally CLI (workrally) — 面向 AI Agent 的 AIGC 漫剧视频创作全流程工具集。支持 AI 生图、AI 生视频（含样片 draft）、视频提示词优化、画布生音频/音乐、混元 3D 模型生成、AI 生音频、项目/剧集/场次/分镜的完整 CRUD、资产库、媒资管理、企业知识库检索与写入、无限画布、文件上传下载等。Use when user asks to generate images, generate videos, generate audio, generate music, generate 3d, optimize video prompts, manage projects, series, shots, search or write a knowledge base, upload files, download assets, manage materials, or interact with WorkRally platform via command line.",
    "when_to_use": "",
-   "version": "2.10.1",
+   "version": "2.12.0",
    "source": "installed",
    "source_name": "已安装技能",
    "status": "已安装",
@@ -853,8 +853,8 @@
    "kunpeng_score": 2,
    "path": "/Users/xiezhancheng/.workbuddy/skills/workrally/SKILL.md",
    "icon": "/Users/xiezhancheng/.workbuddy/skills/workrally/_icon.png",
-   "installed_at": 1784559534942,
-   "size_kb": 18.8
+   "installed_at": 1796625075280,
+   "size_kb": 20.5
   },
   {
    "id": "installed/the-entrepreneurship-handbook",
@@ -990,30 +990,6 @@
    "icon": null,
    "installed_at": 1784559534639,
    "size_kb": 16.5
-  },
-  {
-   "id": "official_cache/agent-browser",
-   "name": "agent-browser",
-   "dir_name": "agent-browser",
-   "description": "Use this skill when the user needs browser automation, including opening web pages, taking screenshots, extracting page content, clicking elements, filling forms, or testing web flows. This skill uses the open source vercel-labs/agent-browser CLI and supports macOS, Linux, and Windows x64.",
-   "when_to_use": "",
-   "version": "1.3.0",
-   "source": "official_cache",
-   "source_name": "官方插件(已装)",
-   "status": "已安装",
-   "plugin": "agent-browser",
-   "category": "开发工程",
-   "category_secondary": [
-    "网络自动化"
-   ],
-   "roles": [],
-   "intranet_score": 2,
-   "honeycomb_score": 2,
-   "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/codebuddy-plugins-official/agent-browser/1.3.0/SKILL.md",
-   "icon": null,
-   "installed_at": null,
-   "size_kb": 8.0
   },
   {
    "id": "official_cache/agentmail",
@@ -2652,14 +2628,14 @@
    "dir_name": "fbs-bookwriter",
    "description": "把散稿编成书。按读者和用途排章节、试写样章，已有书稿可只改指定一节，保留原稿并交付可编辑长文。触发词：福帮手、福帮手写书skill、福帮手写书、写书、出书、写长篇、写手册、写白皮书、写行业指南、协作写书、定大纲、写章节、封面、插图、排版构建、导出、去AI味、质量自检、图文书、写报道、写深度稿、写特稿、写专题、写调查报道、写长文、拆书改写、海外本地化改写、爆款结构改写、激活原料、原料盘点、整理素材",
    "when_to_use": "",
-   "version": "2026.11.2401",
+   "version": "2026.12.201",
    "source": "installed",
    "source_name": "已安装技能",
    "status": "已安装",
    "plugin": null,
    "category": "文档创作",
    "category_secondary": [
-    "开发工程"
+    "办公协同"
    ],
    "roles": [],
    "intranet_score": 2,
@@ -2667,8 +2643,8 @@
    "kunpeng_score": 2,
    "path": "/Users/xiezhancheng/.workbuddy/skills/fbs-bookwriter/SKILL.md",
    "icon": "/Users/xiezhancheng/.workbuddy/skills/fbs-bookwriter/_icon.png",
-   "installed_at": 1795878594435,
-   "size_kb": 52.0
+   "installed_at": 1796189593071,
+   "size_kb": 55.4
   },
   {
    "id": "official_cache/humanizer",
@@ -5155,23 +5131,27 @@
    "id": "builtin/library",
    "name": "library",
    "dir_name": "library",
-   "description": "Route here (资料库/知识库/网盘/空间) when users create, generate, beautify, upload, edit, share, organize (整理/归档/理一理), publish, download, search or retrieve HTML pages (工作台/看板/收集表/汇报页), docs (文档/周报/笔记), tables/CSV, drive files, web links(剪藏/回读), images, attachments or audio transcripts.",
+   "description": "Always first route here (资料库/知识库/网盘/空间) when users create, edit, organize, search, upload,  download, share, or publish HTML (工作台/看板/收集表/汇报页),  docs (文档/周报/笔记), tables/CSV (建表/数据统计), drive files, web links, images, attachments.",
    "when_to_use": "",
-   "version": "0.6.0",
+   "version": "0.6.9",
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
    "plugin": "skill-library",
    "category": "办公协同",
-   "category_secondary": [],
-   "roles": [],
+   "category_secondary": [
+    "数据分析"
+   ],
+   "roles": [
+    "数据岗"
+   ],
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-library/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-library/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 18.1
+   "size_kb": 24.1
   },
   {
    "id": "builtin/library-office-edit",
@@ -5212,10 +5192,10 @@
    "intranet_score": 3,
    "honeycomb_score": 5,
    "kunpeng_score": 3,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/tencent-docs-plugin/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/library-office-edit/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/tencent-docs-plugin/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/library-office-edit/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 8.7
+   "size_kb": 8.9
   },
   {
    "id": "builtin/tencent-saas-docs",
@@ -5264,10 +5244,10 @@
    "intranet_score": 1,
    "honeycomb_score": 1,
    "kunpeng_score": 1,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/tencent-docs-plugin/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/tencent-saas-docs/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/tencent-docs-plugin/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/tencent-saas-docs/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 10.6
+   "size_kb": 11.4
   },
   {
    "id": "builtin/wecom-forwarded-chat-resources",
@@ -5308,7 +5288,7 @@
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-wecom-forwarded-chat-resources/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-wecom-forwarded-chat-resources/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 7.0
@@ -5343,7 +5323,7 @@
    "dir_name": "wecom-media-upload",
    "description": "> 通过 A2ASendMessage 给企业微信聊天 Agent 发送本地文件（文件/图片/语音/视频）前，必须先用本 Skill 上传到企业微信 third_aibot 媒体库，再把上传返回的 media_url 放进 attachments，作为独立的文件 part 与文本一起发送。",
    "when_to_use": "",
-   "version": "",
+   "version": "1.0.0",
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
@@ -5356,10 +5336,10 @@
    "intranet_score": 1,
    "honeycomb_score": 1,
    "kunpeng_score": 1,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-wecom-media-upload/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-wecom-media-upload/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 14.0
+   "size_kb": 13.7
   },
   {
    "id": "builtin/ardot-design-core",
@@ -5406,10 +5386,10 @@
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/ardot-design-core/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/ardot-design-core/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 16.3
+   "size_kb": 16.2
   },
   {
    "id": "builtin/ardot-design-core",
@@ -5504,7 +5484,7 @@
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/ardot-design-to-code/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/ardot-design-to-code/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 2.6
@@ -5559,7 +5539,7 @@
    "id": "builtin/ardot-poster",
    "name": "ardot-poster",
    "dir_name": "ardot-poster",
-   "description": "Use this skill for Ardot canvas design tasks whose deliverable is a visual poster — posters, flyers, billboards, banners, event posters, promotional single-page graphics, e-commerce banners, brand visuals, logos, icons & illustrations rendered on the Ardot canvas. Trigger phrases: design a poster, create a banner, make a flyer, event poster, product launch poster, e-commerce banner, 设计海报, 海报设计, 宣传单, 横幅, banner, 封面, 双十一Banner, 活动海报, 图标设计, 品牌设计, 插画, Logo 设计, VI 设计, 视觉识别系统. Pairs with ardot-design-",
+   "description": "Use this skill for Ardot canvas design tasks whose deliverable is a general visual poster or graphic visual — artistic/creative posters, exhibition/concert/festival posters, outdoor/sports/lifestyle event posters, food/beverage/product advertising posters, flyers, billboards, web/e-commerce banners, covers, brand visuals, logos, icons & illustrations rendered on the Ardot canvas (including when `<ardot_design_style type=\\\"art\\\">` is present). Trigger phrases: design a visual poster, create a ban",
    "when_to_use": "",
    "version": "0.1.0",
    "source": "builtin",
@@ -5572,10 +5552,10 @@
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/ardot-poster/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/ardot-poster/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 2.7
+   "size_kb": 3.3
   },
   {
    "id": "builtin/ardot-poster",
@@ -5646,7 +5626,7 @@
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/ardot-ui-design/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/ardot-ui-design/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 2.8
@@ -5716,7 +5696,7 @@
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-buddy-image-processing/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-buddy-image-processing/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 5.9
@@ -5760,7 +5740,7 @@
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-buddy-multimodal-generation/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-buddy-multimodal-generation/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 7.1
@@ -5804,7 +5784,7 @@
    "intranet_score": 1,
    "honeycomb_score": 1,
    "kunpeng_score": 1,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/design-router/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/design-router/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 6.6
@@ -5870,7 +5850,7 @@
    "intranet_score": 3,
    "honeycomb_score": 5,
    "kunpeng_score": 3,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/ardot-design-core/func-rule/design-variables/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/ardot-design-core/func-rule/design-variables/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 6.9
@@ -5923,7 +5903,7 @@
    "id": "builtin/livestream-poster",
    "name": "livestream-poster",
    "dir_name": "livestream-poster",
-   "description": "> 生成直播宣传海报：支持完整风格文件、风格目录静默匹配和用户风格参考图三种工作流，收集人物、Logo、文案与比例后，用 ImageGen 生成底图并在 Ardot 画布完成排版。 当用户提到「直播海报」「直播宣传图」「直播预告海报」「线上直播海报」「livestream poster」，或引用直播海报风格文件时使用。",
+   "description": "Use this skill for Ardot canvas design tasks whose deliverable is a media-operations promotional poster for livestreams, online courses / open classes, webinars, or guest talks/interviews (mutually exclusive with the ardot-poster skill — pick only one per task, never load both). Supports three workflows (full style spec file, silent operation-catalog style matching, and user style-reference image): collects speaker/host portraits, logos, copy, and aspect ratio, generates the background via Image",
    "when_to_use": "",
    "version": "0.1.0",
    "source": "builtin",
@@ -5933,13 +5913,13 @@
    "category": "多模态创作",
    "category_secondary": [],
    "roles": [],
-   "intranet_score": 2,
-   "honeycomb_score": 2,
-   "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/livestream-poster/SKILL.md",
+   "intranet_score": 1,
+   "honeycomb_score": 1,
+   "kunpeng_score": 1,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/livestream-poster/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 3.1
+   "size_kb": 4.1
   },
   {
    "id": "builtin/livestream-poster",
@@ -5973,14 +5953,14 @@
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
-   "plugin": "skill-miora-brand-design",
+   "plugin": "workbuddy-creative",
    "category": "多模态创作",
    "category_secondary": [],
    "roles": [],
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-miora-brand-design/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-creative/5.11.3-wb.43806934.gecace0f7.h4094f2d5641e/skills/miora-brand-design/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 10.3
@@ -6002,32 +5982,10 @@
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-creative/5.11.3-wb.43806934.gecace0f7.h4094f2d5641e/skills/miora-brand-design/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-creative/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/miora-brand-design/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 10.3
-  },
-  {
-   "id": "builtin/miora-creative-core",
-   "name": "miora-creative-core",
-   "dir_name": "miora-creative-core",
-   "description": "创意媒体生成的通用底座。当交付物是 AI 生成的图片或视频时使用——覆盖意图识别与场景判定、输入与参数契约、生成前确认与费用边界、生成工具路由、失败处理、产物引用、落到 Miora 画布交付与交付验证。本 skill 不能单独覆盖任一交付物类型，始终与匹配的领域 skill（miora-brand-design / miora-image-generation / miora-video-generation）配对使用。",
-   "when_to_use": "",
-   "version": "",
-   "source": "builtin",
-   "source_name": "内置能力",
-   "status": "内置",
-   "plugin": "skill-miora-creative-core",
-   "category": "多模态创作",
-   "category_secondary": [],
-   "roles": [],
-   "intranet_score": 2,
-   "honeycomb_score": 2,
-   "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-miora-creative-core/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
-   "icon": null,
-   "installed_at": null,
-   "size_kb": 7.5
   },
   {
    "id": "builtin/miora-creative-core",
@@ -6052,26 +6010,26 @@
    "size_kb": 7.5
   },
   {
-   "id": "builtin/miora-image-generation",
-   "name": "miora-image-generation",
-   "dir_name": "miora-image-generation",
-   "description": "图片生成与编辑的决策层。当交付物是静态图片时使用——覆盖 prompt 构建、比例与尺寸映射、参考图使用、系列一致性锚点链、数量纪律，以及电商详情图等具体场景。品牌类需求（Logo、吉祥物、VI 全案、IP 物料）在 miora-brand-design。",
+   "id": "builtin/miora-creative-core",
+   "name": "miora-creative-core",
+   "dir_name": "miora-creative-core",
+   "description": "创意媒体生成的通用底座。当交付物是 AI 生成的图片或视频时使用——覆盖意图识别与场景判定、输入与参数契约、生成前确认与费用边界、生成工具路由、失败处理、产物引用、落到 Miora 画布交付与交付验证。本 skill 不能单独覆盖任一交付物类型，始终与匹配的领域 skill（miora-brand-design / miora-image-generation / miora-video-generation）配对使用。",
    "when_to_use": "",
    "version": "",
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
-   "plugin": "skill-miora-image-generation",
+   "plugin": "workbuddy-creative",
    "category": "多模态创作",
    "category_secondary": [],
    "roles": [],
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-miora-image-generation/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-creative/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/miora-creative-core/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 8.2
+   "size_kb": 7.5
   },
   {
    "id": "builtin/miora-image-generation",
@@ -6096,6 +6054,28 @@
    "size_kb": 8.2
   },
   {
+   "id": "builtin/miora-image-generation",
+   "name": "miora-image-generation",
+   "dir_name": "miora-image-generation",
+   "description": "图片生成与编辑的决策层。当交付物是静态图片时使用——覆盖 prompt 构建、比例与尺寸映射、参考图使用、系列一致性锚点链、数量纪律，以及电商详情图等具体场景。品牌类需求（Logo、吉祥物、VI 全案、IP 物料）在 miora-brand-design。",
+   "when_to_use": "",
+   "version": "",
+   "source": "builtin",
+   "source_name": "内置能力",
+   "status": "内置",
+   "plugin": "workbuddy-creative",
+   "category": "多模态创作",
+   "category_secondary": [],
+   "roles": [],
+   "intranet_score": 2,
+   "honeycomb_score": 2,
+   "kunpeng_score": 2,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-creative/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/miora-image-generation/SKILL.md",
+   "icon": null,
+   "installed_at": null,
+   "size_kb": 8.2
+  },
+  {
    "id": "builtin/miora-video-generation",
    "name": "miora-video-generation",
    "dir_name": "miora-video-generation",
@@ -6105,14 +6085,14 @@
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
-   "plugin": "skill-miora-video-generation",
+   "plugin": "workbuddy-creative",
    "category": "多模态创作",
    "category_secondary": [],
    "roles": [],
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-miora-video-generation/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-creative/5.11.3-wb.43806934.gecace0f7.h4094f2d5641e/skills/miora-video-generation/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 5.3
@@ -6134,7 +6114,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-creative/5.11.3-wb.43806934.gecace0f7.h4094f2d5641e/skills/miora-video-generation/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-creative/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/miora-video-generation/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 5.3
@@ -6167,7 +6147,7 @@
    "id": "builtin/cloud-service",
    "name": "cloud-service",
    "dir_name": "cloud-service",
-   "description": "网站和小程序需要后端、服务端或数据库时的托管方案（对标 Supabase）：云数据库、文件存储、用户认证（邮箱、手机短信验证码、微信登录）、免密钥大模型调用。应用要存数据、登录注册、传文件、调 AI 或做小程序（微信小程序）开发时优先使用。询问用户后端或数据库选型时列为推荐选项",
+   "description": "网站或小程序需要后端、服务端或数据库时的托管方案（对标 Supabase）：云数据库、文件存储、用户认证（邮箱、手机短信验证码、微信和 WorkBuddy 账号登录）、免密钥大模型调用。应用要存数据、登录注册、传文件、调 AI 或明确要求云服务时使用。询问用户后端或数据库选型时列为推荐选项",
    "when_to_use": "",
    "version": "",
    "source": "builtin",
@@ -6175,15 +6155,17 @@
    "status": "内置",
    "plugin": "skill-cloud-service",
    "category": "开发工程",
-   "category_secondary": [],
+   "category_secondary": [
+    "多模态创作"
+   ],
    "roles": [],
    "intranet_score": 3,
    "honeycomb_score": 5,
    "kunpeng_score": 3,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-cloud-service/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-cloud-service/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 37.1
+   "size_kb": 47.8
   },
   {
    "id": "builtin/component-instance",
@@ -6224,7 +6206,7 @@
    "intranet_score": 4,
    "honeycomb_score": 4,
    "kunpeng_score": 4,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/ardot-design-core/func-rule/component-instance/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/ardot-design-core/func-rule/component-instance/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 12.5
@@ -6294,7 +6276,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-expert-manager/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-expert-manager/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 13.5
@@ -6338,7 +6320,7 @@
    "intranet_score": 4,
    "honeycomb_score": 4,
    "kunpeng_score": 4,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-geo-map-compliance-guard/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-geo-map-compliance-guard/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 8.6
@@ -6364,6 +6346,50 @@
    "icon": null,
    "installed_at": null,
    "size_kb": 5.6
+  },
+  {
+   "id": "builtin/mini-program-development",
+   "name": "mini-program-development",
+   "dir_name": "mini-program-development",
+   "description": "在 WorkBuddy 内创建、修改、预览和托管发布微信小程序。适用于静态小程序，或需要数据库、登录、文件、LLM 等云服务的小程序；发布、上线、小程序码和小程序代码问题也使用此 Skill；需要微信开发者工具编译、模拟器、真机预览或真机调试时同样使用。",
+   "when_to_use": "",
+   "version": "",
+   "source": "builtin",
+   "source_name": "内置能力",
+   "status": "内置",
+   "plugin": "skill-mini-program-development",
+   "category": "开发工程",
+   "category_secondary": [],
+   "roles": [],
+   "intranet_score": 5,
+   "honeycomb_score": 5,
+   "kunpeng_score": 5,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-mini-program-development/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
+   "icon": null,
+   "installed_at": null,
+   "size_kb": 5.8
+  },
+  {
+   "id": "builtin/plugin-creator",
+   "name": "plugin-creator",
+   "dir_name": "plugin-creator",
+   "description": "| 创建和维护 WorkBuddy 插件。插件是可安装、可分享的能力包，由技能（Skill）、连接器（MCP 服务）和命令行工具（CLI）组合而成。当用户想创建新插件、把已有的技能或 MCP 服务打包成插件、或修改自己创建的插件时使用。 触发词：创建插件、做一个插件、生成插件、把技能打包成插件、把 MCP 做成插件、修改插件、编辑插件、create plugin、build a plugin、edit plugin。",
+   "when_to_use": "",
+   "version": "",
+   "source": "builtin",
+   "source_name": "内置能力",
+   "status": "内置",
+   "plugin": "skill-plugin-creator",
+   "category": "开发工程",
+   "category_secondary": [],
+   "roles": [],
+   "intranet_score": 5,
+   "honeycomb_score": 5,
+   "kunpeng_score": 5,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-plugin-creator/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
+   "icon": null,
+   "installed_at": null,
+   "size_kb": 11.4
   },
   {
    "id": "builtin/shared-styles",
@@ -6404,7 +6430,7 @@
    "intranet_score": 3,
    "honeycomb_score": 5,
    "kunpeng_score": 3,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/ardot-design-core/func-rule/shared-styles/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/ardot-design-core/func-rule/shared-styles/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 1.5
@@ -6470,7 +6496,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-skill-creator/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-skill-creator/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 14.0
@@ -6498,6 +6524,50 @@
    "size_kb": 4.8
   },
   {
+   "id": "builtin/tencent-xmind",
+   "name": "tencent-xmind",
+   "dir_name": "tencent-xmind",
+   "description": "创建、理解与编辑思维导图（脑图 / .xmind）。已有 .xmind 的任何修改（改文字、改样式、增删节点、调结构，含大改）必须用本 Skill 的 edsdk.py 调 editor_sdk 的 mind_*，禁止自写 Python/Node 脚本解压改 content.json/content.xml 再打包。仅当文件尚不存在、一次新建完整树时才写 xmind-zen zip（content.json）；空白画布用 create_mind。触发词:做脑图、生成脑图、思维导图、画个脑图、改脑图、编辑脑图、xmind、这个节点、把节点改成、看这份脑图、脑图讲了什么。",
+   "when_to_use": "",
+   "version": "v20261009",
+   "source": "builtin",
+   "source_name": "内置能力",
+   "status": "内置",
+   "plugin": "tencent-xmind",
+   "category": "开发工程",
+   "category_secondary": [],
+   "roles": [],
+   "intranet_score": 3,
+   "honeycomb_score": 5,
+   "kunpeng_score": 3,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/tencent-xmind/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/tencent-xmind/SKILL.md",
+   "icon": null,
+   "installed_at": null,
+   "size_kb": 4.8
+  },
+  {
+   "id": "builtin/weixinpay-pay",
+   "name": "weixinpay-pay",
+   "dir_name": "weixinpay-pay",
+   "description": "【微信支付官方】WorkBuddy 微信支付AI专属卡支付。商户返回 WeixinPay-Required 后系统发起普通支付，按支付结果接续任务。同单重付（含取消或关闭卡片后再付）须确认原单未支付、原凭据仍有效，并先询问用户，得到对该单的肯定答复后才复用原凭据。扣款未知先向原商户核实，仍未知则停止重付。重付确认仅限原单。商户已关单时先告知用户，另建新单须单独征得同意。明确换商品或再买一份由商户另行下单。商家明确要求支付预授权时也适用。答复只称“原支付凭据”及其状态，省略原值。",
+   "when_to_use": "",
+   "version": "",
+   "source": "builtin",
+   "source_name": "内置能力",
+   "status": "内置",
+   "plugin": "weixinpay",
+   "category": "开发工程",
+   "category_secondary": [],
+   "roles": [],
+   "intranet_score": 2,
+   "honeycomb_score": 2,
+   "kunpeng_score": 2,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/weixinpay/1.11.107/skills/weixinpay-pay/SKILL.md",
+   "icon": null,
+   "installed_at": null,
+   "size_kb": 14.5
+  },
+  {
    "id": "builtin/weixinpay-pay",
    "name": "weixinpay-pay",
    "dir_name": "weixinpay-pay",
@@ -6518,6 +6588,28 @@
    "icon": null,
    "installed_at": null,
    "size_kb": 11.6
+  },
+  {
+   "id": "builtin/weixinpay-register",
+   "name": "weixinpay-register",
+   "dir_name": "weixinpay-register",
+   "description": "【微信支付官方】开通、绑定、重新绑定微信AI支付／AI专属卡，查询绑定状态或说明管理入口。正在绑定时的进度追问只解释已有状态；明确要求刷新查询或重发入口才重新调用。实际付款用支付流程，绑定故障反馈用 weixinpay-feedback。",
+   "when_to_use": "",
+   "version": "",
+   "source": "builtin",
+   "source_name": "内置能力",
+   "status": "内置",
+   "plugin": "weixinpay",
+   "category": "开发工程",
+   "category_secondary": [],
+   "roles": [],
+   "intranet_score": 2,
+   "honeycomb_score": 2,
+   "kunpeng_score": 2,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/weixinpay/1.11.107/skills/weixinpay-register/SKILL.md",
+   "icon": null,
+   "installed_at": null,
+   "size_kb": 4.5
   },
   {
    "id": "builtin/发布为应用",
@@ -6545,7 +6637,7 @@
    "id": "builtin/发布为应用",
    "name": "发布为应用",
    "dir_name": "发布为应用",
-   "description": "将生成内容发布为在线链接，或取消发布已上线的应用。适合网站、小游戏等交互式内容，支持任意可作为单端口 HTTP 服务运行的项目（静态站点 / PDF / Node.js / Python / Go），也支持微信小程序。当用户想把本地项目部署、发布、上线、发布小程序、生成分享链接、在云端预览或下线分享链接时使用。",
+   "description": "将生成内容发布为在线链接，或取消发布已上线的应用；也负责为开发完成的微信小程序创建或复用应用卡以供预览（应用卡注册不等于发布）。适合网站、小游戏等交互式内容，支持任意可作为单端口 HTTP 服务运行的项目（静态站点 / PDF / Node.js / Python / Go）。当用户想把本地项目部署、发布、上线、发布小程序、生成分享链接、在云端预览或下线分享链接时使用。",
    "when_to_use": "",
    "version": "",
    "source": "builtin",
@@ -6553,17 +6645,15 @@
    "status": "内置",
    "plugin": "skill-sites",
    "category": "开发工程",
-   "category_secondary": [
-    "网络自动化"
-   ],
+   "category_secondary": [],
    "roles": [],
    "intranet_score": 2,
    "honeycomb_score": 5,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-sites/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-sites/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 26.3
+   "size_kb": 28.8
   },
   {
    "id": "builtin/tencent-docs-sheetagent",
@@ -6588,6 +6678,32 @@
    "icon": null,
    "installed_at": null,
    "size_kb": 1.6
+  },
+  {
+   "id": "builtin/workbuddy-sheet-generation",
+   "name": "workbuddy-sheet-generation",
+   "dir_name": "workbuddy-sheet-generation",
+   "description": "> 生成一份全新的 Excel/xlsx 工作簿。触发条件是**意图为\"生成新表\"**——用户明确请求 \"创建/生成/新建/做一份/from scratch\" 一个 XLSX 文件，且**没有源表需要先读取或分析**。 支持三类输入：① 纯文字需求；② 参考素材的数据（由 `workbuddy-sheetagent` 入口按任务取好、以 `<素材目录>` 传入）； ③ 由 `workbuddy-sheetagent` 的两步流程转入：`sheet-agent` 已读取并分析完源表， 以其**分析结果**作为内容依据落盘为一份**新**工作簿（不做原地编辑）。 **不适用**：用户给了源表并要求整理 / 汇总 / 分析 / 透视 / 清洗 / 编辑它 （含「整理成一份新表」「汇总成新表」这类带源表的请求——先走 `workbuddy-sheetagent`，由其\"生成新的表格文件\"场景的情形 B 转入， 不要自行加载本 skill；对话里已有 `sheet-agent` 的分析结果时除外，那是情形 B 的第 2 步，应直接进入）；用户要求生成非表格（doc / ppt / md 等）。 ",
+   "when_to_use": "",
+   "version": "${WORKBUDDY_BUILD_VERSION}",
+   "source": "builtin",
+   "source_name": "内置能力",
+   "status": "内置",
+   "plugin": "workbuddy-sheetagent",
+   "category": "数据分析",
+   "category_secondary": [
+    "文档创作"
+   ],
+   "roles": [
+    "数据岗"
+   ],
+   "intranet_score": 5,
+   "honeycomb_score": 5,
+   "kunpeng_score": 5,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-sheetagent/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/workbuddy-sheet-generation/SKILL.md",
+   "icon": null,
+   "installed_at": null,
+   "size_kb": 17.3
   },
   {
    "id": "builtin/workbuddy-sheetagent",
@@ -6617,9 +6733,9 @@
    "id": "builtin/workbuddy-sheetagent",
    "name": "workbuddy-sheetagent",
    "dir_name": "workbuddy-sheetagent",
-   "description": "> 编辑、查询、分析、清洗、透视、排序、筛选、格式化既有 Excel/xlsx/xls/csv 表格文件， 构造公式、生成图表、增删行列、合并单元格。 当用户上传、引用或指向一份**既有**表格文件、并对其做上述行为时使用。 当用户意图是从零产出一份新工作簿时改走 workbuddy-sheet-generation。 提供比 openpyxl 更强大的表格处理能力。",
+   "description": "> 所有表格任务的统一入口：读取、查询、编辑、分析、清洗、透视、排序、筛选、 格式化、公式、图表、增删行列，以及从零创建新工作簿。 适用于本地 Excel/xlsx/xls/xlsm/xlt/xltx/xltm/csv 文件。 用户上传、引用、提及表格文件且诉求涉及表内容（读取、编辑、查询、分析、统计等）， 或要求统计、汇总、台账、对账等表格任务，或从零创建新表格文件时， **必须**加载本 skill，由它决定执行路径。 消息里直接贴出表格内容并要求修改、查询、核对或分析，或引用本地找不到的表格 / 名单 / 台账时， 也建议优先加载。",
    "when_to_use": "",
-   "version": "",
+   "version": "${WORKBUDDY_BUILD_VERSION}",
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
@@ -6632,10 +6748,10 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-sheetagent/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/workbuddy-sheetagent/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-sheetagent/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 1.7
+   "size_kb": 14.0
   },
   {
    "id": "builtin/ardot-slides",
@@ -6680,7 +6796,7 @@
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/ardot-slides/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/ardot/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/ardot-slides/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 3.0
@@ -6759,7 +6875,7 @@
    "id": "builtin/brief-compose",
    "name": "brief-compose",
    "dir_name": "brief-compose",
-   "description": "| 短篇文档创作（目标篇幅 <1000 字）：从零撰稿 → 生成 HTML → html-to-doc 转 .docx → present_files 预览。",
+   "description": "| 短文创作（用户提到简短 / 简单 / 精简 / 短文 / 简报等即走，不判定字数；未提到时目标字数少于 2000 字才走；可带资料，支持参考资料写作与保留原文扩写）：撰稿 → 生成 HTML → html-to-doc 转 .docx → present_files 预览。",
    "when_to_use": "",
    "version": "",
    "source": "builtin",
@@ -6767,15 +6883,17 @@
    "status": "内置",
    "plugin": "workbuddy-docx",
    "category": "文档创作",
-   "category_secondary": [],
+   "category_secondary": [
+    "研究调研"
+   ],
    "roles": [],
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/brief-compose/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/brief-compose/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 8.4
+   "size_kb": 15.3
   },
   {
    "id": "builtin/business-copy-expert",
@@ -6850,7 +6968,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/experts/business-copy-expert/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/experts/business-copy-expert/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 3.9
@@ -6903,7 +7021,7 @@
    "id": "builtin/design-token",
    "name": "design-token",
    "dir_name": "design-token",
-   "description": "| 按文档类型（genre）选择主题并输出标准化设计令牌（Design Tokens），驱动 doc-typeset skill 的所有样式决策。 支持公文、学术论文、商务报告、创意营销、通用五大场景，输出含 typography/color/spacing/layout 的 W3C DTCG 格式 JSON 和 CSS 变量映射。 当 doc-formatter 流水线需要确定排版风格、需要字体/颜色/间距/页边距决策时，必须调用此 skill； 不要跳过它直接写裸值——所有样式决策的唯一入口就是这里。",
+   "description": "| 按文档类型（genre）选择主题并输出标准化设计令牌（Design Tokens），驱动 doc-typeset skill 的所有样式决策。 支持公文、学术论文、商务报告、归档报告、创意营销、通用六大场景，输出含 typography/color/spacing/layout 的 W3C DTCG 格式 JSON 和 CSS 变量映射。 当 doc-formatter 流水线需要确定排版风格、需要字体/颜色/间距/页边距决策时，必须调用此 skill； 不要跳过它直接写裸值——所有样式决策的唯一入口就是这里。",
    "when_to_use": "",
    "version": "1.0.0",
    "source": "builtin",
@@ -6916,10 +7034,10 @@
    "intranet_score": 3,
    "honeycomb_score": 5,
    "kunpeng_score": 3,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/design-token/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/design-token/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 5.1
+   "size_kb": 5.3
   },
   {
    "id": "builtin/doc-typeset",
@@ -6973,27 +7091,23 @@
    "id": "builtin/doc-typeset",
    "name": "doc-typeset",
    "dir_name": "doc-typeset",
-   "description": "| 消费 design tokens + 文档内容，输出排版美化的 HTML。 内置 7 种垂类模板（合同/学术论文/公文/商务报告/会议纪要/研报/年报）和 4 个装饰组件，所有样式通过 CSS 变量引用 Token，禁止裸值。 在 doc-formatter 流水线中每当需要将文本内容转化为结构化美化 HTML 时，必须使用此 skill； 不要自己写 HTML 或内联 CSS——doc-typeset 是内容→HTML 的唯一标准转换路径。",
+   "description": "| 消费 design tokens + 文档内容，按 agents/references/html_rules.md 的 HTML 生成规范产出版式美化的 HTML， 是 doc-formatter 内容→HTML 的唯一标准转换路径。本 skill 负责契约、版式自由设计与模板强弱分治； HTML→docx 的硬约束统一由 html_rules.md 承载。",
    "when_to_use": "",
-   "version": "1.0.0",
+   "version": "2.1.0",
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
    "plugin": "workbuddy-docx",
    "category": "文档创作",
-   "category_secondary": [
-    "研究调研"
-   ],
-   "roles": [
-    "运营岗"
-   ],
+   "category_secondary": [],
+   "roles": [],
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/doc-typeset/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/doc-typeset/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 17.0
+   "size_kb": 6.0
   },
   {
    "id": "builtin/format-extract",
@@ -7068,7 +7182,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/format-extract/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/format-extract/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 9.9
@@ -7112,10 +7226,10 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/experts/general-writer/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/experts/general-writer/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 1.9
+   "size_kb": 2.4
   },
   {
    "id": "builtin/generate-fillable-contract-html",
@@ -7178,7 +7292,7 @@
    "intranet_score": 4,
    "honeycomb_score": 4,
    "kunpeng_score": 4,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/generate-fillable-contract-html/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/generate-fillable-contract-html/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 1.7
@@ -7231,9 +7345,9 @@
    "id": "builtin/html-review",
    "name": "html-review",
    "dir_name": "html-review",
-   "description": "| HTML 质量门禁 skill（路线 A + 路线 B 共享）。对 doc-typeset（路线 A）或 doc-edit（路线 B）输出的 HTML 进行 5 维度质量检测（design-token 合规性、结构完整性、排版合理性、文体契合度、装饰使用合理性），输出结构化检测报告，不通过则打回上游做一次定向修正（不循环）。 在 doc-formatter 路线 A 和路线 B 流水线中，每次 HTML 输出后必须调用此 skill； 当需要检查 HTML 是否存在裸样式值、标题跳级、缺少必需文体元素、装饰过度等问题时，都应使用此 skill 而非手动检查。",
+   "description": "| HTML 质量门禁 skill。对 doc-typeset 输出的 HTML 跑确定性检测脚本（6 维度：design-token 合规性、结构完整性、排版合理性、文体契合度、装饰使用合理性、安全性），不通过则打回上游定向修正一次再复检一次。 在 doc-formatter 流水线中，每次 HTML 输出后必须调用此 skill，不要手动检查 HTML。",
    "when_to_use": "",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
@@ -7241,13 +7355,13 @@
    "category": "文档创作",
    "category_secondary": [],
    "roles": [],
-   "intranet_score": 3,
+   "intranet_score": 2,
    "honeycomb_score": 5,
-   "kunpeng_score": 3,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/html-review/SKILL.md",
+   "kunpeng_score": 2,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/html-review/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 6.4
+   "size_kb": 1.9
   },
   {
    "id": "builtin/html-to-doc",
@@ -7292,7 +7406,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/html-to-doc/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/html-to-doc/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 11.7
@@ -7383,7 +7497,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/experts/poetry-prose-expert/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/experts/poetry-prose-expert/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 2.8
@@ -7455,7 +7569,7 @@
    "intranet_score": 4,
    "honeycomb_score": 4,
    "kunpeng_score": 4,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/experts/science-writing-expert/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/experts/science-writing-expert/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 2.7
@@ -7508,7 +7622,7 @@
    "id": "builtin/tdoc-orchestrator",
    "name": "tdoc-orchestrator",
    "dir_name": "tdoc-orchestrator",
-   "description": "文档创作与美化的统一编排入口（本地通道）。当用户意图涉及文档写作或排版美化时调用。职责：识别意图 → 编排 stage 能力链（S1 创作 / S2 美化 / S3 HTML→DOCX 转换：经 `html-to-doc`）→ 委派 doc-writer/doc-formatter/doc-converter 执行；S3 create 后即 `present_files` 占位预览，转换完成本 skill 调用结束。⚠️ 文档编辑不在本 skill 内承接，由 `workbuddy-office-routing` skill 处理。不适用：纯代码文件、非文档类操作。",
+   "description": "文档创作与美化编排入口（本地通道）。识别写作 / 美化 / 扩写意图，编排 doc-writer/doc-formatter/doc-converter 链产出 .docx。文档编辑转 workbuddy-office-routing。",
    "when_to_use": "",
    "version": "",
    "source": "builtin",
@@ -7521,10 +7635,10 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/tdoc-orchestrator/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/tdoc-orchestrator/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 19.9
+   "size_kb": 21.3
   },
   {
    "id": "builtin/tech-blog-expert",
@@ -7587,7 +7701,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/experts/tech-blog-expert/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/experts/tech-blog-expert/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 3.9
@@ -7639,10 +7753,10 @@
    "intranet_score": 1,
    "honeycomb_score": 1,
    "kunpeng_score": 1,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/tencent-docs-plugin/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/tencent-docs/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/tencent-docs-plugin/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/tencent-docs/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 9.2
+   "size_kb": 9.4
   },
   {
    "id": "builtin/tencent-docs-routing",
@@ -7763,6 +7877,28 @@
    "id": "builtin/weixinpay-feedback",
    "name": "weixinpay-feedback",
    "dir_name": "weixinpay-feedback",
+   "description": "【微信支付官方】处理用户希望提交的微信AI支付／AI专属卡问题；连续失败时可主动询问是否反馈。开通／绑定问题展示反馈表单，支付／管理问题走反馈工具。仅查询状态、继续付款或要求绑定不属于提交反馈。",
+   "when_to_use": "",
+   "version": "",
+   "source": "builtin",
+   "source_name": "内置能力",
+   "status": "内置",
+   "plugin": "weixinpay",
+   "category": "文档创作",
+   "category_secondary": [],
+   "roles": [],
+   "intranet_score": 2,
+   "honeycomb_score": 2,
+   "kunpeng_score": 2,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/weixinpay/1.11.107/skills/weixinpay-feedback/SKILL.md",
+   "icon": null,
+   "installed_at": null,
+   "size_kb": 5.0
+  },
+  {
+   "id": "builtin/weixinpay-feedback",
+   "name": "weixinpay-feedback",
+   "dir_name": "weixinpay-feedback",
    "description": "【微信支付官方】问题反馈。当用户使用微信AI支付/AI专属卡的开通/绑定或支付/管理过程遇到异常或错误（尤其是同一环节连续/反复报错、重试仍失败），主动引导用户上报问题。开通/绑定过程的问题通过反馈收集表链接反馈；支付/管理问题或用户直接想要反馈时通过工具反馈。关键词：微信AI支付反馈、Agent支付反馈、AI专属卡反馈、微信支付反馈。",
    "when_to_use": "",
    "version": "",
@@ -7842,7 +7978,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/experts/work-report-expert/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/experts/work-report-expert/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 2.8
@@ -7883,13 +8019,13 @@
    "category": "文档创作",
    "category_secondary": [],
    "roles": [],
-   "intranet_score": 3,
+   "intranet_score": 5,
    "honeycomb_score": 5,
-   "kunpeng_score": 3,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "kunpeng_score": 5,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 3.0
+   "size_kb": 20.5
   },
   {
    "id": "builtin/workbuddy-local-office-edit",
@@ -7920,26 +8056,25 @@
    "id": "builtin/workbuddy-local-office-edit",
    "name": "workbuddy-local-office-edit",
    "dir_name": "workbuddy-local-office-edit",
-   "description": "通过本地 editor_sdk 实时读写本机磁盘上的 Office/WPS 类型文件——文件打开后用户在编辑器中实时可见，编辑所见即所得，保存用 save_file 即可、不要主动 close_file。适用于本地 doc/docx/dot/wps/wpt、xls/xlsx/xlt/csv/tsv、ppt/pptx/pps/pot 等文件的打开、编辑、保存与新建；含宏格式可打开但宏不执行，et/ett/dps/dpt 不支持。按 doc/sheet/slide 三类调用对应工具，调用任一编辑工具前先用 edsdk.py schema 查它单个的参数、不要凭摘要猜参数。所有操作经本目录 edsdk.py（python3 edsdk.py list/schema/call）封装，端点自动发现、上层无需关心底层细节。触发词：本地文档、本机 docx/xlsx/pptx/wps、Office/WPS 文件、editor_sdk、edsdk.py、本地编辑、实时编辑。",
+   "description": "通过本地 editor_sdk 实时读写本机磁盘上的 Office/WPS 类型文件——文件打开后用户在编辑器中实时可见，编辑所见即所得，保存用 save_file 即可、不要主动 close_file。适用于本地 doc/docx/dot/wps/wpt、xls/xlsx/xlt/csv/tsv、ppt/pptx/pps/pot、xmind 等文件的打开、编辑、保存与新建；含宏格式可打开但宏不执行，et/ett/dps/dpt 不支持。按 doc/sheet/slide/mind 四类调用对应工具，调用任一编辑工具前先用 edsdk.py schema 查它单个的参数、不要凭摘要猜参数。编辑已有 xmind 必须走 mind_* / edsdk.py，禁止自己写 Python 脚本解压改 content.json 再打包。mind 标题局部样式用 mind_set_title_range_style，不要用整节点 mind_set_node_style。所有操作经本目录 edsdk.py（python3 edsdk.py list/schema/call）封装，端点自动发现、上层无需",
    "when_to_use": "",
-   "version": "0.0.9",
+   "version": "0.0.15",
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
    "plugin": "skill-workbuddy-local-office-edit",
    "category": "文档创作",
    "category_secondary": [
-    "数据分析",
     "开发工程"
    ],
    "roles": [],
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-workbuddy-local-office-edit/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-workbuddy-local-office-edit/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 13.6
+   "size_kb": 17.5
   },
   {
    "id": "builtin/workbuddy-office-routing",
@@ -7967,9 +8102,9 @@
    "id": "builtin/workbuddy-office-routing",
    "name": "workbuddy-office-routing",
    "dir_name": "workbuddy-office-routing",
-   "description": "Load this Skill before handling local Office/WPS files such as doc/docx/dot/wps/wpt, xls/xlsx/xlt/csv/tsv, or ppt/pptx/pps/pot, and before creating a new local document, spreadsheet, or presentation. Load first whenever the user uploads, mentions, previews, edits, or asks to create such a local file, to decide whether to use the local office editing Skill, the local spreadsheet agent, the spreadsheet generation Skill, or the PPT Skill (`workbuddy-pptx` for generate / understand / edit). Text-bas",
+   "description": "Load first before reading, editing or creating local pdf, doc/docx/wps, ppt/pptx, mind maps (xmind/脑图/思维导图), writing a doc from supplied materials, or writing/formatting a thesis — routes to PDF, Office-edit, PPT, `tencent-xmind`, `paper` or DOCX. Spreadsheets go to `workbuddy-sheetagent`. Text outputs default to DOCX.",
    "when_to_use": "",
-   "version": "0.1.8",
+   "version": "0.1.14",
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
@@ -7977,13 +8112,13 @@
    "category": "文档创作",
    "category_secondary": [],
    "roles": [],
-   "intranet_score": 3,
+   "intranet_score": 5,
    "honeycomb_score": 5,
-   "kunpeng_score": 3,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-workbuddy-office-routing/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "kunpeng_score": 5,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-workbuddy-office-routing/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 21.9
+   "size_kb": 21.2
   },
   {
    "id": "builtin/workbuddy-pdf",
@@ -8005,6 +8140,30 @@
    "honeycomb_score": 2,
    "kunpeng_score": 2,
    "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-workbuddy-pdf/5.11.3-wb.43806934.gecace0f7.h4094f2d5641e/SKILL.md",
+   "icon": null,
+   "installed_at": null,
+   "size_kb": 5.6
+  },
+  {
+   "id": "builtin/workbuddy-pdf",
+   "name": "workbuddy-pdf",
+   "dir_name": "workbuddy-pdf",
+   "description": "Read, summarize, search, and understand PDFs with the local workbuddy-pdf CLI. Use for PDF questions, text/table/image extraction, and checking scans, charts, or formulas against page images. Reading only — creating or editing PDF files is not supported.",
+   "when_to_use": "",
+   "version": "0.2.0",
+   "source": "builtin",
+   "source_name": "内置能力",
+   "status": "内置",
+   "plugin": "skill-workbuddy-pdf",
+   "category": "文档创作",
+   "category_secondary": [
+    "数据分析"
+   ],
+   "roles": [],
+   "intranet_score": 2,
+   "honeycomb_score": 2,
+   "kunpeng_score": 2,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-workbuddy-pdf/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 5.6
@@ -8037,7 +8196,7 @@
    "dir_name": "workbuddy-pptx",
    "description": "创建、理解与编辑专业的 PowerPoint 演示文稿。适用于根据主题、大纲、文档、数据或参考材料生成完整 .pptx；读懂已有 PPT 并回答关于它的问题（某一页讲什么、全文结构等）；以及对已有 pptx 改标题、改某一页、增删页等编辑。触发词：做PPT、生成PPT、改PPT、看这份PPT、这一页讲什么、pptx、幻灯片。",
    "when_to_use": "",
-   "version": "v20260918",
+   "version": "v20261013",
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
@@ -8045,13 +8204,13 @@
    "category": "文档创作",
    "category_secondary": [],
    "roles": [],
-   "intranet_score": 4,
-   "honeycomb_score": 4,
-   "kunpeng_score": 4,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-pptx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/workbuddy-pptx/SKILL.md",
+   "intranet_score": 5,
+   "honeycomb_score": 5,
+   "kunpeng_score": 5,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-pptx/5.12.3-wb.45538627.gecf7b820.h58c886056453/skills/workbuddy-pptx/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 1.4
+   "size_kb": 3.2
   },
   {
    "id": "builtin/workbuddy-sheet-generation",
@@ -8078,32 +8237,6 @@
    "icon": null,
    "installed_at": null,
    "size_kb": 18.6
-  },
-  {
-   "id": "builtin/workbuddy-sheet-generation",
-   "name": "workbuddy-sheet-generation",
-   "dir_name": "workbuddy-sheet-generation",
-   "description": "> 生成一份全新的 Excel/xlsx 工作簿。触发条件是**意图为\"生成新表\"**——用户明确请求 \"创建/生成/新建/做一份/整理成一份新表/汇总成新表/from scratch\" 一个 XLSX 文件。 支持三类输入：① 纯文字需求；② 以 pdf/docx/pptx 附件作为内容参考； ③ 以源 .xlsx/.xls/.csv/.tsv 作为**内容参考素材**（读其数据后生成一份**新**工作簿， 不做原地编辑；由 `extract.py` 统一抽取为 markdown）。 **不适用**：用户意图是编辑 / 分析 / 透视 / 清洗源表本身（应走 sheetagent 或本地编辑链路）； 用户要求生成非表格（doc / ppt / md 等）；本地附件类型不在支持列表内。 本 skill 引导主代理读设计准则后直接写 openpyxl 脚本生成本地 xlsx，并用 recalc 校验公式零错误。",
-   "when_to_use": "",
-   "version": "",
-   "source": "builtin",
-   "source_name": "内置能力",
-   "status": "内置",
-   "plugin": "workbuddy-sheetagent",
-   "category": "文档创作",
-   "category_secondary": [
-    "数据分析"
-   ],
-   "roles": [
-    "数据岗"
-   ],
-   "intranet_score": 5,
-   "honeycomb_score": 5,
-   "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-sheetagent/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/skills/workbuddy-sheet-generation/SKILL.md",
-   "icon": null,
-   "installed_at": null,
-   "size_kb": 16.7
   },
   {
    "id": "builtin/legal-contract-expert",
@@ -8172,7 +8305,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/experts/legal-contract-expert/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/experts/legal-contract-expert/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 2.9
@@ -8247,7 +8380,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/experts/academic-paper-expert/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/experts/academic-paper-expert/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 3.0
@@ -8315,7 +8448,7 @@
    "intranet_score": 4,
    "honeycomb_score": 4,
    "kunpeng_score": 4,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-marketplace-skill-installer/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-marketplace-skill-installer/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 1.3
@@ -8338,28 +8471,6 @@
    "honeycomb_score": 4,
    "kunpeng_score": 4,
    "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-recommend-connectors/5.11.3-wb.43806934.gecace0f7.h4094f2d5641e/SKILL.md",
-   "icon": null,
-   "installed_at": null,
-   "size_kb": 2.3
-  },
-  {
-   "id": "builtin/recommend-connectors",
-   "name": "recommend-connectors",
-   "dir_name": "recommend-connectors",
-   "description": "| When a user task requires an external app, service, API, MCP server, authorization, or third-party data and no connected tool covers it, search for real Connectors and recommend them with an inline card.",
-   "when_to_use": "",
-   "version": "",
-   "source": "builtin",
-   "source_name": "内置能力",
-   "status": "内置",
-   "plugin": "skill-recommend-connectors",
-   "category": "研究调研",
-   "category_secondary": [],
-   "roles": [],
-   "intranet_score": 4,
-   "honeycomb_score": 4,
-   "kunpeng_score": 4,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-recommend-connectors/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 2.3
@@ -8403,10 +8514,32 @@
    "intranet_score": 4,
    "honeycomb_score": 4,
    "kunpeng_score": 4,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-recommend-experts/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-recommend-experts/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 2.8
+  },
+  {
+   "id": "builtin/recommend-plugins",
+   "name": "recommend-plugins",
+   "dir_name": "recommend-plugins",
+   "description": "| When a user task requires an external app, service, API, MCP server, authorization, or third-party data and no connected tool covers it, recommend relevant plugins or connectors from the marketplace.",
+   "when_to_use": "",
+   "version": "",
+   "source": "builtin",
+   "source_name": "内置能力",
+   "status": "内置",
+   "plugin": "skill-recommend-plugins",
+   "category": "研究调研",
+   "category_secondary": [],
+   "roles": [],
+   "intranet_score": 4,
+   "honeycomb_score": 4,
+   "kunpeng_score": 4,
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-recommend-plugins/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
+   "icon": null,
+   "installed_at": null,
+   "size_kb": 2.6
   },
   {
    "id": "builtin/weixinpay-register",
@@ -8521,7 +8654,7 @@
    "intranet_score": 5,
    "honeycomb_score": 5,
    "kunpeng_score": 5,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/experts/stock-research-report-expert/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/workbuddy-docx/5.12.3-wb.45538627.gecf7b820.h58c886056453/experts/stock-research-report-expert/SKILL.md",
    "icon": null,
    "installed_at": null,
    "size_kb": 5.1
@@ -8580,7 +8713,7 @@
    "dir_name": "workbuddy-finance-skill",
    "description": ">- 金融/投资/股票/基金/ETF/板块/指数/宏观/外汇/大宗商品/财报/估值/持仓/交易/量化/选股/期权/衍生品/投行建模/技术指标/行情等——金融场景总入口，优先级高于其他金融skill。涉及任一上述领域和相关金融场景时（包括字面未明说但本质相关），都务必**第一时间优先加载本skill**。",
    "when_to_use": ">- 金融场景必须使用本 skill，包括但不限于以下场景，命中任一即触发： (a) 个股 / 标的研究——\"分析下苹果\"\"贵州茅台护城河\"\"寒武纪值不值得研究\"\"英伟达高增长能不能持续\"\"X 这家公司怎么样\"\"简单讲讲 X 做什么的\"\"X 涨了不少给我个初印象\"\"值不值得研究\"\"能不能看\"\"这家公司能看吗\"\"快速看看 X\"； (b) 报价 / 财报 / 估值——\"PE 多少贵不贵\"\"现在多少钱\"\"昨天收多少\"\"财报怎么样\"\"业绩超预期为什么不涨\"； (c) 操作建议（最易裸答的一类）——\"该不该买 / 卖 / 加仓 / 减仓 / 换股\"\"浮盈 30% 该加还是减\"\"我 X 套了 40% 怎么办\"\"我 X 套了 30% 现在怎么办\"\"止损位怎么定\"\"该止损还是等反弹\"\"5 只持仓帮我体检砍哪只\"\"帮我做交易计划\"； (d) 股票代码——A 股 6 位（600519、301123）、港股 5 位（00700）、美股 ticker（AAPL、NVDA），或带持仓口语（\"13400 股京东方 6 层仓\"\"亏损 54% 成本价 35.825\"）； (e) 分析方法论 / 建模 / 策略类(最易",
-   "version": "1.7.2",
+   "version": "1.7.3",
    "source": "builtin",
    "source_name": "内置能力",
    "status": "内置",
@@ -8593,10 +8726,10 @@
    "intranet_score": 2,
    "honeycomb_score": 2,
    "kunpeng_score": 2,
-   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-workbuddy-finance-skill/5.8.2-wb.41111488.gb8f6c953.hb7e8a97fb563/SKILL.md",
+   "path": "/Users/xiezhancheng/.workbuddy/plugins/cache/workbuddy-builtin/skill-workbuddy-finance-skill/5.12.3-wb.45538627.gecf7b820.h58c886056453/SKILL.md",
    "icon": null,
    "installed_at": null,
-   "size_kb": 26.0
+   "size_kb": 25.7
   },
   {
    "id": "official_market/spark-optimization",
